@@ -1,5 +1,14 @@
 [
 	{
+		"content": "rex and rexdiff are chaning how I dev",
+		"path": "20261119003913",
+		"sha": "815bbfd2e331f24dd7cb4569807d935d6966e5e9",
+		"html_url": "https://github.com/danielmichaels/zet/tree/main/20261119003913",
+		"download_url": "https://raw.githubusercontent.com/danielmichaels/zet/main/20261119003913/README.md",
+		"date": "2026-11-19T00:00:00Z",
+		"name": "rex and rexdiff are chaning how I dev"
+	},
+	{
 		"content": "It's Orb'in time",
 		"path": "20260923002958",
 		"sha": "fcf8b09b95d6be6c3c484f6398a55428169360cb",
@@ -1611,15 +1620,6 @@
 		"name": "goland: highlight error without mouse hover"
 	},
 	{
-		"content": "I need to track contract time",
-		"path": "20221016002414",
-		"sha": "6a2ddd4eedaa0bf7b44b4377f002f46cc2b6f0fe",
-		"html_url": "https://github.com/danielmichaels/zet/tree/main/20221016002414",
-		"download_url": "https://raw.githubusercontent.com/danielmichaels/zet/main/20221016002414/README.md",
-		"date": "2022-10-16T00:00:00Z",
-		"name": "I need to track contract time"
-	},
-	{
 		"content": "create cli reminder script",
 		"path": "20221016044558",
 		"sha": "679f3112f72d2537f2ee1ccd3463027bdc52af7c",
@@ -1636,6 +1636,15 @@
 		"download_url": "https://raw.githubusercontent.com/danielmichaels/zet/main/20221016025223/README.md",
 		"date": "2022-10-16T00:00:00Z",
 		"name": "go parsing seconds into time.Duration"
+	},
+	{
+		"content": "I need to track contract time",
+		"path": "20221016002414",
+		"sha": "6a2ddd4eedaa0bf7b44b4377f002f46cc2b6f0fe",
+		"html_url": "https://github.com/danielmichaels/zet/tree/main/20221016002414",
+		"download_url": "https://raw.githubusercontent.com/danielmichaels/zet/main/20221016002414/README.md",
+		"date": "2022-10-16T00:00:00Z",
+		"name": "I need to track contract time"
 	},
 	{
 		"content": "Contract time countdown and hours remaining",
