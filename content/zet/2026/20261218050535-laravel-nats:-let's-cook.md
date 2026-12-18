@@ -39,11 +39,9 @@ Which is why I have started work on [laravel-nats] for Go. It currently supports
 - [Request/reply](https://github.com/danielmichaels/laravel-nats/blob/main/examples/events/README.md) for communicating with other NATS services.
 - A [transactional outbox](https://github.com/danielmichaels/laravel-nats/blob/main/docs/outbox.md) for publishing messages after database transactions commit.
 
-The queue driver also supports [workflows, notifications, scheduled jobs, and queued event listeners](https://github.com/danielmichaels/laravel-nats/blob/main/examples/workflow/README.md).
+To show it all in action.. I said "claude make a fun demo" and it said *let me cook*
 
-To show it all in action.. I said claude make a fun demo and it said *let me cook*
-
-And now we have [JetStream Pizza][jp]
+And now we have [JetStream Pizza][jp]!
 
 [Laravel-go]: https://laravel.com/go
 [laravel-nats]: https://github.com/danielmichaels/laravel-nats
