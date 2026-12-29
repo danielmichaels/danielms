@@ -1,5 +1,14 @@
 [
 	{
+		"content": "Switched to Rex Quick Terminal",
+		"path": "20261229135402",
+		"sha": "a7f8990a1f9c9542f53059c409a66ac6b9eda645",
+		"html_url": "https://github.com/danielmichaels/zet/tree/main/20261229135402",
+		"download_url": "https://raw.githubusercontent.com/danielmichaels/zet/main/20261229135402/README.md",
+		"date": "2026-12-29T00:00:00Z",
+		"name": "Switched to Rex Quick Terminal"
+	},
+	{
 		"content": "Laravel NATS: let's cook",
 		"path": "20261218050535",
 		"sha": "b708c6788886e1b6bbb1a2bbdfc6a44350a9a290",
@@ -1629,6 +1638,15 @@
 		"name": "goland: highlight error without mouse hover"
 	},
 	{
+		"content": "I need to track contract time",
+		"path": "20221016002414",
+		"sha": "6a2ddd4eedaa0bf7b44b4377f002f46cc2b6f0fe",
+		"html_url": "https://github.com/danielmichaels/zet/tree/main/20221016002414",
+		"download_url": "https://raw.githubusercontent.com/danielmichaels/zet/main/20221016002414/README.md",
+		"date": "2022-10-16T00:00:00Z",
+		"name": "I need to track contract time"
+	},
+	{
 		"content": "create cli reminder script",
 		"path": "20221016044558",
 		"sha": "679f3112f72d2537f2ee1ccd3463027bdc52af7c",
@@ -1645,15 +1663,6 @@
 		"download_url": "https://raw.githubusercontent.com/danielmichaels/zet/main/20221016025223/README.md",
 		"date": "2022-10-16T00:00:00Z",
 		"name": "go parsing seconds into time.Duration"
-	},
-	{
-		"content": "I need to track contract time",
-		"path": "20221016002414",
-		"sha": "6a2ddd4eedaa0bf7b44b4377f002f46cc2b6f0fe",
-		"html_url": "https://github.com/danielmichaels/zet/tree/main/20221016002414",
-		"download_url": "https://raw.githubusercontent.com/danielmichaels/zet/main/20221016002414/README.md",
-		"date": "2022-10-16T00:00:00Z",
-		"name": "I need to track contract time"
 	},
 	{
 		"content": "Contract time countdown and hours remaining",
